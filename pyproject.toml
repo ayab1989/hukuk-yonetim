@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hukuk-yonetim"
+version = "0.1.0"
+description = "Türk usul hukuku için açık kaynak süre, e-tebligat (UETS), resmî tatil ve adli tatil hesaplama kütüphanesi ve CLI aracı."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "ayab1989" }
+]
+keywords = [
+  "hukuk",
+  "turkish-law",
+  "hmk",
+  "iyuk",
+  "cmk",
+  "iik",
+  "adli-tatil",
+  "sure-hesaplama",
+  "uets",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Legal Industry",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Natural Language :: Turkish",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business",
+]
+
+[project.scripts]
+hukuk-sure = "hukuk_yonetim.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/ayab1989/hukuk-yonetim"
+Repository = "https://github.com/ayab1989/hukuk-yonetim"
+Issues = "https://github.com/ayab1989/hukuk-yonetim/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
